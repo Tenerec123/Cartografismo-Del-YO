@@ -1,6 +1,7 @@
 const pages = [
-  { code: "P320", title: "Plantilla en construcción", category: "PÁGINA / EN PREPARACIÓN", href: "ejercicios/P320.html" },
-  { code: "P324", title: "Plantilla en construcción", category: "PÁGINA / EN PREPARACIÓN", href: "ejercicios/P324.html" },
+  { code: "P320", title: "Maricarmen, en prensa", category: "PRENSA / RECORTES", href: "ejercicios/P320.html", action: "VER RECORTES" },
+  { code: "P83", title: "Celestina y Doofenshmirtz", category: "FOTOS / DÍPTICO", href: "ejercicios/P83.html", action: "VER FOTOS" },
+  { code: "P324", title: "Máximo San Juan", category: "VIÑETA / HUMOR", href: "ejercicios/P324.html", action: "VER VIÑETA" },
   { code: "P318", title: "Juan 5:4", category: "TEXTO / VARIANTES", href: "ejercicios/P318.html", action: "VER EJERCICIO" },
   { code: "P330", title: "Anuncios", category: "PUBLICIDAD / ARCHIVO", href: "ejercicios/P330.html", action: "VER ANUNCIOS" },
 ];
